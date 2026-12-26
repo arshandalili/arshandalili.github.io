@@ -241,7 +241,7 @@ googleAnalytics = "UA-XXXXXXX-Y"
 
         [[params.publications.list]]
         title = "Model Merging via Multi-Teacher Knowledge Distillation"
-        meta = "Submitted to ICML 2026 · [arXiv:2512.21288](https://arxiv.org/abs/2512.21288)"
+        meta = "Under review · [arXiv:2512.21288](https://arxiv.org/abs/2512.21288)"
         tagline = "S. A. Dalili, M. Mahdavi."
 
         [[params.publications.list]]
