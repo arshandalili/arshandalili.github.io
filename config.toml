@@ -218,6 +218,10 @@ googleAnalytics = "UA-XXXXXXX-Y"
         enable = true
 
         [[params.teaching.list]]
+        title = "CSE 580: Foundations of Deep Learning (Penn State)"
+        instructor = "Prof. Mehrdad Mahdavi"
+        date = "Fall 2026"
+        [[params.teaching.list]]
         title = "CMPSC 448: Machine Learning and Algorithmic AI (Penn State)"
         instructor = "Prof. Mehrdad Mahdavi"
         date = "Spring 2025"
