@@ -202,9 +202,9 @@ googleAnalytics = "UA-XXXXXXX-Y"
         date = "Jan 2025 - Present"
         body = "Advisor: Prof. Mehrdad Mahdavi"
         topics = [
-            "**Inference-time alignment:** steering LLMs toward behaviors such as truthfulness, helpfulness, and detoxification without retraining, and studying when steering degrades long generations.",
-            "**Representation engineering:** designing interventions on LLM activations that respect their geometry and adapt to each query.",
-            "**Mechanistic interpretability:** decomposing LLM representations into interpretable features with subspace-aware sparse autoencoders, building on the linear representation and superposition hypotheses.",
+            "**Inference-time alignment:** building language models whose behavior can be guided, corrected, and personalized while they run, so that alignment becomes a continuous, controllable process, not something fixed during training.",
+            "**Representation engineering:** treating the internal representations of a model as a programmable interface, and working toward a principled science of reading, shaping, and composing the concepts that drive its behavior.",
+            "**Mechanistic interpretability:** uncovering how models organize knowledge and carry out reasoning, so that understanding a model from the inside becomes the foundation for trusting, controlling, and improving it.",
         ]
 
         [[params.research.list]]
