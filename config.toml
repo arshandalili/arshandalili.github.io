@@ -225,8 +225,18 @@ googleAnalytics = "UA-XXXXXXX-Y"
         enable = true
 
         [[params.publications.list]]
-        title = "Subspace-Aware Sparse Autoencoders for Mechanistic Interpretability (SASA)"
-        meta = "Submitted to ICML 2026"
+        title = "When and Why Activation Steering Degrades Long Generations?"
+        meta = "ICLR 2027"
+        tagline = "S. A. Dalili, M. Mahdavi."
+
+        [[params.publications.list]]
+        title = "Conditional Optimal Bridge for Riemannian Activation Steering (COBRAS)"
+        meta = "NeurIPS 2026 · [arXiv:2607.10517](https://arxiv.org/abs/2607.10517)"
+        tagline = "S. A. Dalili, A. N. Sridhar, V. Narayanan, M. Mahdavi."
+
+        [[params.publications.list]]
+        title = "Subspace-Aware Sparse Autoencoders for Effective Mechanistic Interpretability (SASA)"
+        meta = "NeurIPS 2026 · [arXiv:2606.06333](https://arxiv.org/abs/2606.06333)"
         tagline = "S. A. Dalili, M. Mahdavi."
 
         [[params.publications.list]]
