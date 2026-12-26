@@ -337,3 +337,12 @@ googleAnalytics = "UA-XXXXXXX-Y"
 
 
 
+
+# Serve the root CV.pdf from the site, so browsers open it instead of downloading it
+[module]
+    [[module.mounts]]
+    source = "static"
+    target = "static"
+    [[module.mounts]]
+    source = "CV.pdf"
+    target = "static/CV.pdf"
