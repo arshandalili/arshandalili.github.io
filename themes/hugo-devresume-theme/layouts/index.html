@@ -20,6 +20,12 @@
 
                 <hr>
 
+                {{ if .Site.Params.news.enable }}
+                {{ partial "news.html" . }}
+
+                <hr>
+                {{ end }}
+
                 {{ if .Site.Params.summary.enable }}
                 {{ partial "summary.html" . }}
                 {{ end }}

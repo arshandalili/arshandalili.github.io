@@ -141,6 +141,46 @@ a.resume-link {
 .resume-intro {
 	font-size: 0.875rem;
 }
+
+.news-section {
+	background: rgba(0, 0, 0, 0.035);
+	border-radius: 0.25rem;
+	padding: 1rem 1.25rem;
+	font-size: 0.875rem;
+}
+
+.news-item {
+	display: flex;
+	align-items: baseline;
+	+ .news-item {
+		margin-top: 0.5rem;
+	}
+}
+
+.news-date {
+	flex: 0 0 4.75rem;
+	white-space: nowrap;
+	font-size: 0.75rem;
+}
+
+.news-badge {
+	flex: 0 0 auto;
+	min-width: 12rem;
+	margin-right: 0.75rem;
+	padding: 0.15rem 0.6rem;
+	border-radius: 0.25rem;
+	background: $theme-color-primary;
+	color: #fff;
+	font-size: 0.75rem;
+	font-weight: bold;
+	text-align: center;
+	white-space: nowrap;
+}
+
+.news-title {
+	font-weight: 500;
+	color: $theme-text-color-primary;
+}
 .resume-main {
 	.item-title {
 		font-size: 1rem;
@@ -202,6 +242,17 @@ a.resume-link {
 	.resume-contact {
 	    border-left: 0;
     }
+	.news-item {
+		flex-wrap: wrap;
+	}
+	.news-badge {
+		min-width: 0;
+		margin-right: 0;
+	}
+	.news-title {
+		flex: 0 0 100%;
+		margin-top: 0.2rem;
+	}
 }
 
 

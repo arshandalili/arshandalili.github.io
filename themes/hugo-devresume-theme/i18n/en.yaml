@@ -10,6 +10,8 @@
   translation: Extracurricular Activities
 - id: languages
   translation: Languages
+- id: news
+  translation: News
 - id: projects
   translation: Projects
 - id: skills

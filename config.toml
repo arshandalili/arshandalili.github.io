@@ -57,6 +57,30 @@ googleAnalytics = "UA-XXXXXXX-Y"
 
 
 
+    [params.news]
+        enable = true
+
+        [[params.news.list]]
+        date = "Dec 2026"
+        venue = "Accepted at ICLR 2027"
+        title = "When and Why Activation Steering Degrades Long Generations?"
+
+        [[params.news.list]]
+        date = "Sep 2026"
+        venue = "Accepted at NeurIPS 2026"
+        title = "[Conditional Optimal Bridge for Riemannian Activation Steering (COBRAS)](https://arxiv.org/abs/2607.10517)"
+
+        [[params.news.list]]
+        date = "Sep 2026"
+        venue = "Accepted at NeurIPS 2026"
+        title = "[Subspace-Aware Sparse Autoencoders for Effective Mechanistic Interpretability (SASA)](https://arxiv.org/abs/2606.06333)"
+
+
+
+
+
+
+
     [params.skills]
         enable = true
 
@@ -227,42 +251,42 @@ googleAnalytics = "UA-XXXXXXX-Y"
         [[params.publications.list]]
         title = "When and Why Activation Steering Degrades Long Generations?"
         meta = "ICLR 2027"
-        tagline = "S. A. Dalili, M. Mahdavi."
+        tagline = "**S. A. Dalili**, M. Mahdavi."
 
         [[params.publications.list]]
         title = "Conditional Optimal Bridge for Riemannian Activation Steering (COBRAS)"
         meta = "NeurIPS 2026 · [arXiv:2607.10517](https://arxiv.org/abs/2607.10517)"
-        tagline = "S. A. Dalili, A. N. Sridhar, V. Narayanan, M. Mahdavi."
+        tagline = "**S. A. Dalili**, A. N. Sridhar, V. Narayanan, M. Mahdavi."
 
         [[params.publications.list]]
         title = "Subspace-Aware Sparse Autoencoders for Effective Mechanistic Interpretability (SASA)"
         meta = "NeurIPS 2026 · [arXiv:2606.06333](https://arxiv.org/abs/2606.06333)"
-        tagline = "S. A. Dalili, M. Mahdavi."
+        tagline = "**S. A. Dalili**, M. Mahdavi."
 
         [[params.publications.list]]
         title = "Model Merging via Multi-Teacher Knowledge Distillation"
         meta = "Under review · [arXiv:2512.21288](https://arxiv.org/abs/2512.21288)"
-        tagline = "S. A. Dalili, M. Mahdavi."
+        tagline = "**S. A. Dalili**, M. Mahdavi."
 
         [[params.publications.list]]
         title = "Imaginations of WALL-E: Reconstructing Experiences with an Imagination-Inspired Module"
         meta = "[arXiv:2308.10354](https://arxiv.org/abs/2308.10354)"
-        tagline = "Z. S. Taghavi, S. Gooran, S. A. Dalili, H. Amirzadeh, M. J. Nematbakhsh, H. Sameti."
+        tagline = "Z. S. Taghavi, S. Gooran, **S. A. Dalili**, H. Amirzadeh, M. J. Nematbakhsh, H. Sameti."
 
         [[params.publications.list]]
         title = "SUT at SemEval-2023 Task 1: Prompt Generation for Visual Word Sense Disambiguation"
         meta = "SemEval 2023 (ACL Anthology) · [Paper](https://aclanthology.org/2023.semeval-1.298/)"
-        tagline = "O. Ghahroodi, S. A. Dalili, S. Mesforoush, E. Asgari."
+        tagline = "O. Ghahroodi, **S. A. Dalili**, S. Mesforoush, E. Asgari."
 
         [[params.publications.list]]
         title = "AIMA at SemEval-2024 Task 3: Simple Yet Powerful Emotion Cause Pair Analysis"
         meta = "SemEval 2024 (ACL Anthology) · [Paper](https://aclanthology.org/2024.semeval-1.243/)"
-        tagline = "A. Ghahramani Kure, M. Dehghani, M. M. Abootorabi, N. Ghazizadeh, S. A. Dalili, E. Asgari."
+        tagline = "A. Ghahramani Kure, M. Dehghani, M. M. Abootorabi, N. Ghazizadeh, **S. A. Dalili**, E. Asgari."
 
         [[params.publications.list]]
         title = "AIMA at SemEval-2024 Task 10: History-Based Emotion Recognition in Hindi-English Code-Mixed Conversations"
         meta = "SemEval 2024 (ACL Anthology) · [Paper](https://aclanthology.org/2024.semeval-1.244/)"
-        tagline = "M. M. Abootorabi, N. Ghazizadeh, S. A. Dalili, A. Ghahramani Kure, M. Dehghani, E. Asgari."
+        tagline = "M. M. Abootorabi, N. Ghazizadeh, **S. A. Dalili**, A. Ghahramani Kure, M. Dehghani, E. Asgari."
 
 
 
