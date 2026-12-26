@@ -200,7 +200,12 @@ googleAnalytics = "UA-XXXXXXX-Y"
         [[params.research.list]]
         name = "Graduate Research Assistant, Pennsylvania State University"
         date = "Jan 2025 - Present"
-        body = "Advisor: Prof. Mehrdad Mahdavi. Inference-time alignment, representation engineering, mechanistic interpretability, model merging, cancer multi-omics, and Alzheimer's biomarkers."
+        body = "Advisor: Prof. Mehrdad Mahdavi"
+        topics = [
+            "**Inference-time alignment:** steering LLMs toward behaviors such as truthfulness, helpfulness, and detoxification without retraining, and studying when steering degrades long generations.",
+            "**Representation engineering:** designing interventions on LLM activations that respect their geometry and adapt to each query.",
+            "**Mechanistic interpretability:** decomposing LLM representations into interpretable features with subspace-aware sparse autoencoders, building on the linear representation and superposition hypotheses.",
+        ]
 
         [[params.research.list]]
         name = "Research Assistant, UKP Lab, TU Darmstadt"
