@@ -34,9 +34,11 @@
 
                 <div class="resume-body">
 
+                    {{ $aside := or .Site.Params.languages.enable .Site.Params.interests.enable }}
+
                     <div class="row">
 
-                        <div class="resume-main col-12 col-lg-8 col-xl-9 pr-0 pr-lg-5">
+                        <div class="resume-main col-12{{ if $aside }} col-lg-8 col-xl-9 pr-0 pr-lg-5{{ end }}">
 
                             {{ if .Site.Params.education.enable }}
                             {{ partial "education.html" . }}
@@ -67,11 +69,15 @@
                             {{ partial "information.html" . }}
                             {{ end }}
 
-                            
+                            {{ if .Site.Params.skills.enable }}
+                            {{ partial "skills.html" . }}
+                            {{ end }}
 
                         </div><!--//resume-main-->
 
+                        {{ if $aside }}
                         {{ partial "sidebar.html" . }}
+                        {{ end }}
 
                     </div><!--//row-->
 
